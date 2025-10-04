@@ -1,0 +1,185 @@
+html {
+    scroll-behavior: smooth;
+    background-color: slategray;
+}
+body{
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+    font-size: xx-large;
+}
+
+/* Navigation Bar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 50px;
+    height: 80px;
+    background-color: silver;
+}
+nav .left h1 {
+    font-size: 40px;
+    font-weight: 600;
+    letter-spacing: .5px;
+}
+nav .right a {
+    color: var(--text-color); 
+    margin: 0 10px;  
+    padding: 5px 15px;
+    border-radius: 5px; 
+}
+nav .right a span {
+    margin-left: 5px;
+}
+
+/* Profile */
+.profile .text .headshot {
+    background-color: silver;
+    flex: 2;
+    display: flex;
+    justify-content: center;
+    width: 1600px;
+    height: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 20%;
+}
+.profile .text p {
+    text-align: center;
+}
+
+.profile .text .headshot img {
+    border-radius: 50%;
+    text-align: center;
+}
+
+.profile .text .links a {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 5px;
+    margin-right: 10px;
+    margin-bottom: 10px;
+}
+
+/* Education */
+.education-block {
+    text-align: center;
+    background-color: silver;
+    margin-top: 20px;
+    border-radius: 25%;
+}
+.education-block .edu-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+.education-block .edu-container .njit-logo {
+    width: 250px;
+    height: auto;
+}
+.education-block .edu-container .edu-text {
+    text-align: left;
+    max-width: 500px;
+}
+.education-block .edu-container .edu-text .edu-info .school {
+    color: red;
+}
+.education-block .edu-container .edu-text .edu-info .education-date {
+    font-style: italic;
+}
+.education-block .edu-container .edu-text p {
+    font-style: italic;
+    color: blue;
+}
+
+/* Work Experience */
+.workexp-block {
+    background-color: silver;
+    max-width: 700px;
+    margin: 50px auto;
+    padding: 30px 40px;
+    border-radius: 20%;
+}
+.workexp-block .header{
+    text-transform: uppercase;
+    color: blue;
+    margin-bottom: 15px;
+    border-bottom: 2px solid ;
+    padding-bottom: 4px;
+    letter-spacing: .5px;
+}
+.workexp-block .job {
+    margin-bottom: 25px;
+}
+.workexp-block .job h3 {
+    margin: 5px;
+    letter-spacing: .5px;
+}
+.workexp-block .job .role {
+    font-style: italic;
+    font-weight: 400;
+    color: #333;
+    margin-left: 5px;
+}
+.workexp-block .job .description {
+    font-weight: 400;
+    margin-top: 6px;
+    line-height: 1.6;
+}
+.side-image {
+    width: 350px;
+    height: auto;
+    border-radius: 50%;
+    object-fit: cover;
+}
+/* Skills */
+.skills-block {
+    background-color: silver;
+    max-width: 900px;
+    margin: 40px auto;
+    border-radius: 16px;
+    padding: 28px 32px;
+    text-align: center;
+}
+.skills-block h2 {
+    color: blue;
+    text-transform: uppercase;
+    letter-spacing: .5px;
+    border-bottom: 2px solid;
+    padding-bottom: 8px;
+}
+.skills-block .skills-group {
+    margin-bottom: 16px;
+}
+.skills-block .skills-group h3 {
+    margin: 0 0 8px;
+    color: #415472;
+    text-transform: uppercase;
+    letter-spacing: .5px;
+}
+.skills-block .skills-group .items {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.skills-block .skills-group .items li {
+    background-color: white;
+    padding: 5px 19px;
+    border-radius: 100px;
+    border: 1px solid;
+    font-weight: 500;
+}
+/* Footer */
+footer {
+    text-align: center;
+    background-color: whitesmoke;
+}
+
+
+
+
+
+
+
